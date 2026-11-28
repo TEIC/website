@@ -396,12 +396,11 @@ Council resumes at 13:30.
 | [2944](https://github.com/TEIC/TEI/issues/2944) | 2026-08-12 | 2026-08-12 |  | **No Status Label** Add `<witness>` to `att.typed` | Completed 2026-08-15. |
 
 
-
 #### TEI Technical Contributor Program Subgroup
 * TOC and EB worked on the Technical Contributor Program
      * Determine the cohort and contact them
      * Launch website
-     * Determine Council mentors: SB and JT
+     * Determine Council mentors.
      * First cohort: Not a practice run, just a real group we start with.
 
 * Completion criteria: 2 issues or PRs: one is straightforward, and the other is more challenging.
@@ -413,4 +412,82 @@ Council resumes at 13:30.
 
 <h2 id="M-2026-08-17">Monday, 8/17</h2>
 
+### Council discussion of the TEI Technical Contributor Program
+
+Council reviewed a draft syllabus and guide well in progress thanks to EB and TOC. Discussion:
+
+* We may need to clarify that there's a difference between mentoring and teaching/providing a lesson on the material. Providing a lesson means you've provided material that could be pre-recorded, accessed differently.  
+* Let's make sure this is properly crediting EB and TOC as authors or editors  
+* Mentors: EBB, MS, HBS, SB, JT, MH.  
+* Windows support: TOC takes responsibility for this.   
+* Action on EB by 2026-12: Create a Zenodo repository for this  
+* Retaining pre-recorded sessions--use a Zenodo repo  
+  * [https\://zenodo.org/communities/teic/](https://zenodo.org/communities/teic/)  
+  * MH: Be aware that there is a 50 GB limit on file upload for Zenodo  
+  * Use the TEI Zenodo repository. Peter Stadler is the controller of this; MH thinks we would upload our publication as a draft, and then Peter would review and publish it. Should others have that privilege too? The Infrastructure Group should talk about this.  
+  * Need to request admin privileges for the TEI Zenodo
+
+* HBS: How do we provide formal recognition of graduates of the TEI Technical Contributor program?   
+  * Badge  
+  * Formal letter from Board  
+  * Mention in Release notes  
+  * List of Technical Contributors/TEI Fellows on the website  
+  * JT: Should we have another word for this for people's use on a CV?  
+    * TEI Technical Fellow has more academic cachet  
+  * UHK: To differentiate between current collaborators and the cohort of "fellows".   
+    * HBS: maybe general contributors shouldn’t have their own website, since updating these list may be difficult, but the “fellows” of the Contributor Program should.  
+    * Discussion: Fellows should have their own page on the TEI website, year by year.  
+  * JT: Perhaps the Technical Contributor program can raise funds and help support those involved.   
+  * MS: Define the time investment in hours. This is helpful for curriculum equivalence calculations, say in grad programs, and (JT) the Canadian Certificate for Digital Humanities. Could get formal accreditation for this program.  
+    * Microcredentialing: UHK could try registering this at Rostock too. There the estimate is 5 sessions for 2 hours there (See [U. Rostock on EU-CONEXUS microcredentials](https://www.uni-rostock.de/internationales/internationales-profil/eu-conexus-europaeische-hochschule/fuer-studierende/micro-credentials). 
+    * TR: Also able to give a class and Digital Humanities credits at Würzburg (see [here](https://www.uni-wuerzburg.de/zpd/studium/bachelor/bachelor-po-2024/)).   
+  * Do we have a max number for enrollees?  
+    * Might change every year depending on Council members' availability?  
+    * Maximum number is hard to estimate right now. Let's see.   
+  * TR: Will there be self-study sessions \+ fixed time slots?  
+    * It may not be possible for everyone to attend all fixed time slots?  
+    * Small-group mentoring will involve more flexible meeting arrangements  
+  * This will start in January 2027 for having all the pre-recorded materials in place.  
+    * What pre-recorded material do we need?   
+    * IDE might be able to contribute resources to the syllabus, some are in English  
+    * Recording a mentoring session may not be super helpful for others not working with specific tech, etc.   
+    * Mentors / mentees could meet to see what the program is like ahead of time, maybe also work on pre-recorded teaching material.  
+    * MS: We all have a lot of material, but it might be good to coordinate the material and curate it so it doesn't overlap.   
+    * MH: Students may not be ready. Will appreciate a clearer schedule when things officially begin.
+
+### Discussion of Council meetings and decision-making
+
+#### Planning of meetings to the end of the year
+
+* Small subgroup meetings, timezone-dependent, are helpful to improve ticket turnaround time. It might be nice to make P5 ticket work simply be in small group meetings. 
+* Council to host monthly P5 meeting and an alternating Stylesheets and P6 meeting: So Stylesheets and P6 rotate each month. 
+  		* General agreement that we cannot expect everyone to attend all of th meetings between subgroups, Stylesheets, P6. 
+  		* Pull request system will help with reviewing subgroup activities.
+  		* P6 discussions will likely not be limited to Council sessions, but be conducted in subgroups too.
+
+#### Processes for reviewing and resolving tickets. 
+
+* When working in subgroups on a PR, should we make a policy to assign it to someone else outside of the subgroup to review and merge it?
+		* MH: It would be good to consider the issue of trust when it comes to completing tickets. We can trust that if 3 or 4 of us agree on a ticket, it should be approved to go.      
+		* We may need a policy on deadlock: When we're divided and there's not a clear majority, or when we do have a clear majority with a few vocal dissenters.
+		* Discussion / review of Council's practice of discussion and voting on tickets. Bylaws do indicate we are to vote. But we don't formally vote often. We form consensus in discussion, and then we respond to the community. Should we set some clearer principles for decision making: voting, discussion, and community input?  
+	* We create a `#P5-tickets` Slack channel for Council to experiment with Slack canvas and the P5 ticket table. This channel (but only this one) can be used for the Technical Contributor program as well. Also keep tables in the Council agendas to review holistically.	    
+  * Scheduling tickets for discussion during TEI Council meetings is generally agreed to be a good idea to try to keep us informed about which tickets are high priority. Try to keep the list down to 2 or 3 tickets to be addressed per call. Ask for people to add tickets to the Council agenda document the week before a call. Council all gets involved in helping with F2F agendas   
+    
+#### What's next for P6 development?
+
+* Grant planning activities, to be shared between Council and Board. All grant activities must be approved / directed by Board, but we are working together on details, content, finding calls. 
+	* Should there be a dedicated grants committee, more than just the shared Board-Council Slack channel? Likely there will be different committees forming per grant opportunity. 
+		*  Note the difference btw the TEI Consortium seeking a grant and individuals among us that we ask partnership/research grants w/ Consortium. TEI can be asked to be a corporation partner on individual grants.  
+    * We can start preparing info that could be useful for grants and refine our ideas for P6. Make good statements including timelines that are clear / helpful and can be used by the Board for applications. Need to determine the timeline, this is a priority and definitely Council's responsibility. And address the points that James raised during the P6 panel to convince the Board, write a compelling argument for funding. 
+ 
+  
+### Closing ticket activity: merging pull requests 
+
+Council merged PRs:
+
+* [2946](https://github.com/TEIC/TEI/pull/2946): Add \<am\> to att.transcriptional, closes [\#2752](https://github.com/TEIC/TEI/issues/2752)  
+* [2950](https://github.com/TEIC/TEI/pull/2950): Empty element example improved, closes [\#2177](http://github.com/TEIC/TEI/issues/2177)  
+* [2952](https://github.com/TEIC/TEI/pull/2952): Makes \<rs\> a member of att.datable, closes [\#2389](https://github.com/TEIC/TEI/issues/2389)  
+* [2954](https://github.com/TEIC/TEI/pull/2954): added att.global.editorialStatus and related guidelines language, closes [\#2013](https://github.com/TEIC/TEI/issues/2013)
 
