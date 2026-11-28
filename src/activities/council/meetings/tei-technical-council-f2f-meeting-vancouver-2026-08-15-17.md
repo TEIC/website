@@ -155,7 +155,11 @@ Dimitra: We need to have wider representation of the TEI community on Council. T
 * Option to extend the election voting deadline until before the end of the conference to allow more time to submit votes, but also meet candidates running for election. Downside is that people who are not able to attend the conference will not benefit from this “extra exposure time”.
 * **Request for Board**: Revise the voting procedure with regard to transparency.
 
-#### TEI plugin for the oXygen XML Editor
+
+### Lunch break
+Council resumes ~14:00.
+
+### TEI plugin for the oXygen XML Editor
 
 Should we continue to support it?
 * HBS: Council should not be supporting and promoting proprietary software that is not free.
@@ -349,10 +353,63 @@ SHACL
 * Actually try to use the current class system to build a more semantic customization, to evaluate the feasibility of doing what James Cummings suggested. 
 
 
-LUNCH BREAK [12:00 – 13:30pm]
+### Lunch break
+Council resumes at 13:30.
+
+### P5 Tickets + Other Subgroup Activity 
+
+* Before dividing into subgroups, Council reviewed [#2948](https://github.com/TEIC/TEI/pull/2948). Problem: ambiguity in the DTD content model example that DTDs cannot process. Reviewed SB's fix, and merged PR. 
+
+#### P5 Open Pull Requests
+
+
+| PR | Created | Last Comment | Pull request title | Council discussion notes |
+| ----- | ----- | ----- | ----- | ----- |
+| [2599](https://github.com/TEIC/TEI/pull/2599) | 2024-10-06 | 2026-07-14 | version number, take 2 | We agree this is ready to merge following some simple edits.  |
+| [2942](https://github.com/TEIC/TEI/pull/2942) | 2026-08-10 | — | Fix two small mistakes in Guidelines | Merged |
+| [2945](https://github.com/TEIC/TEI/pull/2945) | 2026-08-16 | 2026-08-16 | Add \<witness\> to att.typed | Merged |
+| [2946](https://github.com/TEIC/TEI/pull/2946)  | 2026-08-16 | 2026-08-16 | Add \<am\> to att.transcriptional | Merged |
+
+#### P5 Issues that need discussion
+
+| Issue Number | Created | Last Comment | Council Group | Issue title | Discussion Notes |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| [1516](https://github.com/TEIC/TEI/issues/1516) | 2016-10-10 | 2026-05-09 | RV, EBB, HBS | appInfo spec is somewhat unintuitive; interpretation of pointing elements and of the lack thereof. Preliminary note for F2F: is from 2016 and has fresh comments. MH says “This is a good time to revisit this.”" | **Group 1** thinks we can solve this with just prose and an additional example using `<ref>`and a `<desc>`, plus a recommendation that when you don't use a pointer or ref that you may wish to explain in a `<desc>` whether the application altered the entire document or unspecified portions of it. There are recent discussions on TEI-L list about how to work with indicating responsibility of AI agents, and general agreement that appInfo / application is a good place for indicating such information. We consider the need to use `<desc>` for describing an application's alteration of a document, and possibly including `<listRef>` to point to entries in a change log. An example  can also show how different kinds of pointing, say to a separate document or section including prompts, vs. just document locations that were modified.  **Council decision:** Assigned to UHK and TOC to implement proposed changes. |
+| [2013](https://github.com/TEIC/TEI/issues/2013) | 2020-07-10 | 2025-09-01 | RV, EBB, HBS | Add more elements to att.docStatus. Prelim notes for F2F: was forgotten after we got a proposal, it may be time to revisit.  | **Group 1:** Two different attributes? (say   `@status`  for documents and `@edStatus or @encStatus` for the current node and its atts \+ descendents. We can't just keep  `@status` and scope it differently when it's on revisionDesc b/c it would be ambiguous: already used in different ways. For example, `@status` on `<del>`  indicates something about the source document.  Sample values (from existing \`@status\* draft \* candidate \* expired \* frozen \* proposed\* proofed \* recommendation \* submitted \* unfinished \* unpublished \* published\* cross-checked\* approved\* cleared\* deprecated **Council F2F discussion:** we are favoring `@edStatus` as a member of att.global.change with tei.enumerated  |
+| [2040](https://github.com/TEIC/TEI/issues/2040) | 2020-10-15 | 2025-08-12 | RV, EBB, HBS | elementRef cannot reference a namespaced elementSpec. Prelim notes for F2f: [2040](https://github.com/TEIC/TEI/issues/2040) could be closed (it has merit but there’s a workaround) or ATOP folks could chime in. | **Group 1:** We think this should be closed. Also  note an open PR related to this that should be merged: [https\://github.com/TEIC/TEI/pull/2897](https://github.com/TEIC/TEI/pull/2897)   |
+| [2111](https://github.com/TEIC/TEI/issues/2111) | 2021-02-11 | 2022-04-02 | MS, MH, SB | Ruby Schematron rules result in warnings | This is a bug in STF, and although we shouldn’t have to fix it, we might as well do so for the benefit of anyone using STF. NOTE: We think it might now be possible to do this in Pure ODD using \<attList org=”choice”\>, so we should check that. Group suggest to make this Green. Council Discussion: Yes--go to implement. |
+| [2125](https://github.com/TEIC/TEI/issues/2125) | 2021-03-19 | 2025-08-15 | RV, EBB, HBS | The build process should download epubcheck instead of storing it in the repo. Prelim notes for F2F: [2125](https://github.com/TEIC/TEI/issues/2125) is still assigned to Peter Stadler and could be swiftly moved to status go or dismissed. | Discuss if and how do we vendor in and keep updated Saxon and epubcheck. See also \#[1547](https://github.com/TEIC/TEI/issues/1547)  |
+| [2146](https://github.com/TEIC/TEI/issues/2146) | 2021-05-17 | 2021-05-19 | UHK, TR, JT | @copyOf should take a position on attributes | We discussed this and added our comment to the existing discussion in the ticket. We are in favor of one of the options that Hugh had proposed before. **Council Decision disagrees:** @copyOf should be limited to element contents and **not the attributes.** This is noted on the ticket: Go for TR to add clarification in the text that See [https\://github.com/TEIC/TEI/issues/2951](https://github.com/TEIC/TEI/issues/2951) for a fix required as a result of this decision.Posting here because GitHub is down: I checked all our mentions of @copyOf, and it talks ONLY of “content”. In the XML 1.1 spec:content ::= CharData? ((element \| Reference \| CDSect \| PI \| Comment) CharData?)\*So attributes are definitely not included by definition. |
+| [2177](https://github.com/TEIC/TEI/issues/2177) | 2021-08-26 | 2021-08-26 | UHK, TR, JT  | Bad example for `<empty/>` element | Agreed that this is a bad example. We think it should be removed and replaced by something a bit more explanatory. We solved this and created a PR. |
+| [2180](https://github.com/TEIC/TEI/issues/2180) | 2021-09-03 | 2026-02-06 | RV, EBB, HBS  | `<person>` should be a member of att.typed | Discussion about the sensitivities of making `<person>` a member of att.typed. Is it the encoders’ job to make this decision? Good example is @type=real and @type=fictional. If the type of person is reflected in the source, it makes sense to encode it as such. What @type categories are ambiguous in P5 on lists: For example \<listPerson type="generated"\> (probably types the list) vs \<listPerson type="fictional"\> (probably types the persons). This seems like something that should be clarified in P6. Council decision: yes: Status Go on ticket. |
+| [2355](https://github.com/TEIC/TEI/issues/2355) | 2022-09-30 | 2024-10-08 |  | teidata.numeric values | SB thinks as it has been almost 2 years, this should just be closed, won’t fix |
+| [2358](https://github.com/TEIC/TEI/issues/2358) | 2022-10-14 | 2024-10-08 |  | definitions in the text: markup and handling | MS, SB and MH believe this can be closed because a) what it suggests would be an inordinate amount of work, b) nobody will ever actually do it, and c) any given person can get their own AI to do it on their own copy or fork of the Guidelines. |
+| [2373](https://github.com/TEIC/TEI/issues/2373) | 2022-11-24 | — | MS, SB, MH | reconsider model.listLike | This is neither a feature request nor a bug report. We suggest closing the ticket without action. Good example to keep in mind for P6 abstract model.  |
+| [2374](https://github.com/TEIC/TEI/issues/2374) | 2022-11-24 | 2026-01-06 |  | make model.listLike available in front | MH, SB and MS suggest that this be accepted; there is no reason to have model.listLike in \<back\> but not in \<front\>. |
+| [2389](https://github.com/TEIC/TEI/issues/2389) | 2023-01-26 | 2023-11-08 | MS, SB, MH | rs should be datable | Subgroup suggests to make rs att.datable and implement the remarks and example suggested by SB on Nov 7, 2023   |
+| [2398](https://github.com/TEIC/TEI/issues/2398) | 2023-02-21 | 2023-02-27 | MH, MS, SB | definition of `<mentioned>` too restrictive | MH, MS, SB subgroup recommends rephrasing as in the latest comment on the ticket. This is minor and uncontroversial. |
+| [2408](https://github.com/TEIC/TEI/issues/2408) | 2023-03-22 | 2023-09-05 | MH, MS, SB | crediting the uncredited (roles of speakers in a drama) | Subgroup suggests to use @type=”omitted” on \<castItem\>; @resp can be used in addition to point to the editor responsible for the decision.  |
+| [2601](https://github.com/TEIC/TEI/issues/2601) | 2024-10-06 | 2024-10-07 | MS, MH, SB | Ruby: Need for additional guidelines or revisions for extensive annotations to text | MH asked OP to provide transcription of xmp of long ruby they posted. If no response, no action needed. |
+| [2602](https://github.com/TEIC/TEI/issues/2602) | 2024-10-08 | — | MS, MH, SB | update remarks in term | Subgroup suggest to delete the last sentence OR we should actually deprecate the frickin’ things. (We lean towards the former.)NOTE: We should consider depreciating @cRef all over. |
+| [2940](https://github.com/TEIC/TEI/issues/2940) | 2026-07-31 | — |  | **No Status Label** Schematron rule for attribute duplication needs refinement: Prelim F2F notes: [2940](https://github.com/TEIC/TEI/issues/2940) a schematron rule is producing false warnings \- seems urgent? | Subsequently determined not to be urgent (see comments on ticket.) |
+| [2944](https://github.com/TEIC/TEI/issues/2944) | 2026-08-12 | 2026-08-12 |  | **No Status Label** Add `<witness>` to `att.typed` | Completed 8/15. |
 
 
 
+#### TEI Technical Contributor Program Subgroup
+* TOC and EB worked on the Technical Contributor Program
+     * Determine the cohort and contact them 
+     * Launch website
+     * Determine Council mentors: SB and JT
+     * First cohort: Not a practice run, just a real group we start with.
+     
+* Completion criteria: 2 issues or PRs: one is straightforward, and the other is more challenging.
+
+* Badge awarded for TEI Technical Contributors: to be designed. 
+
+* Some reference terms for mentors  and teachers: What does the time commitment look like and what are the responsibilities? 
 
 
 <h2 id="M-2026-08-17">Monday, 8/17</h2>
+
+
