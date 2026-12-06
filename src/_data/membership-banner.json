@@ -4,6 +4,10 @@
     "en": "Become a member",
     "es": "Hazte miembro"
   },
+  "posters": [
+    "/img/ask-not-tei.svg",
+    "/img/winter-is-coming-tei.svg"
+  ],
   "slogans": {
     "en": [
       "Membership keeps the Guidelines alive for everyone.",

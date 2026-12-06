@@ -41,7 +41,7 @@ The root index pages, `index.en.md` and `index.es.md` are special in that they a
 
 ## Building Locally
 
-The website can be built locally. To do so, first make sure you have Node (20+), npm (10+), and git installed. 
+The website can be built locally. To do so, first make sure you have **Node 22.22.2+** (or 24.15+ / 26+), npm (10+), and git installed. Earlier node versions will fail when loading the Eleventy config with an error like `Unexpected token 'with'`, because current dependencies (notably jsdom) use import attributes that older Node versions cannot parse.
 
 Then check out the repository and install all dependencies
 
@@ -107,6 +107,7 @@ It is loaded by a small JS in `src/assets/js/membership-banner.js`) via the regu
 On some pages that were not loading this bundle (i.e. News and Documentation sections) the script is explicitly loaded in their templates (in `src/_layouts/`, `documentation.njk` and `news.njk`).
 
 Slogans on the banner are picked randomly on each page display from `src/_data/membership-banner.json`.
+On hover over the banner a membership poster is picked randomly from the list.
 
 Banner styles are in `src/assets/css/membership-banner.css`
 
