@@ -107,6 +107,7 @@ It is loaded by a small JS in `src/assets/js/membership-banner.js`) via the regu
 On some pages that were not loading this bundle (i.e. News and Documentation sections) the script is explicitly loaded in their templates (in `src/_layouts/`, `documentation.njk` and `news.njk`).
 
 Slogans on the banner are picked randomly on each page display from `src/_data/membership-banner.json`.
+On hover over the banner a membership poster is picked randomly from the list.
 
 Banner styles are in `src/assets/css/membership-banner.css`
 
