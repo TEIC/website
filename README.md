@@ -41,7 +41,7 @@ The root index pages, `index.en.md` and `index.es.md` are special in that they a
 
 ## Building Locally
 
-The website can be built locally. To do so, first make sure you have Node (20+), npm (10+), and git installed. 
+The website can be built locally. To do so, first make sure you have **Node 22.22.2+** (or 24.15+ / 26+), npm (10+), and git installed. Earlier node versions will fail when loading the Eleventy config with an error like `Unexpected token 'with'`, because current dependencies (notably jsdom) use import attributes that older Node versions cannot parse.
 
 Then check out the repository and install all dependencies
 
