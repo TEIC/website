@@ -63,10 +63,17 @@
     filter: drop-shadow(0 14px 28px rgba(8, 36, 63, 0.35));
   }
 
-  .tei-membership-banner__popup svg {
+  .tei-membership-banner__popup svg,
+  .tei-membership-banner__popup .tei-membership-banner__poster {
     display: block;
     width: 100%;
     height: auto;
+  }
+
+  .tei-membership-banner__poster-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
   }
 
   .tei-membership-banner__popup .join,

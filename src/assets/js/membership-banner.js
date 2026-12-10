@@ -87,25 +87,41 @@
       ? config.posters
       : ["/img/ask-not-tei.svg"];
     var posterUrl = posters[Math.floor(Math.random() * posters.length)];
+    var isRaster = /\.(png|jpe?g|gif|webp)(\?|$)/i.test(posterUrl);
 
     var popup = document.createElement("div");
     popup.className = "tei-membership-banner__popup";
-    fetch(posterUrl)
-      .then(function (response) {
-        if (!response.ok) {
-          throw new Error(String(response.status));
-        }
-        return response.text();
-      })
-      .then(function (markup) {
-        popup.innerHTML = markup;
-        var join = popup.querySelector("a");
-        if (join) {
-          join.setAttribute("href", config.href);
-          join.setAttribute("xlink:href", config.href);
-        }
-      })
-      .catch(function () {});
+
+    if (isRaster) {
+      var posterLink = document.createElement("a");
+      posterLink.href = config.href;
+      posterLink.className = "tei-membership-banner__poster-link";
+      posterLink.setAttribute("aria-label", localized(config.label, lang) || "Membership");
+
+      var img = document.createElement("img");
+      img.src = posterUrl;
+      img.alt = "";
+      img.className = "tei-membership-banner__poster";
+      posterLink.appendChild(img);
+      popup.appendChild(posterLink);
+    } else {
+      fetch(posterUrl)
+        .then(function (response) {
+          if (!response.ok) {
+            throw new Error(String(response.status));
+          }
+          return response.text();
+        })
+        .then(function (markup) {
+          popup.innerHTML = markup;
+          var join = popup.querySelector("a");
+          if (join) {
+            join.setAttribute("href", config.href);
+            join.setAttribute("xlink:href", config.href);
+          }
+        })
+        .catch(function () {});
+    }
 
     banner.appendChild(link);
     banner.appendChild(popup);
