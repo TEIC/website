@@ -109,5 +109,19 @@ On some pages that were not loading this bundle (i.e. News and Documentation sec
 Slogans on the banner are picked randomly on each page display from `src/_data/membership-banner.json`.
 On hover over the banner a membership poster is picked randomly from the list.
 
+Posters are listed in the same JSON file. SVG posters are plain URL strings (they should carry their own `<title>` / `<desc>` for accessibility). Non-SVG posters (e.g. PNG) **must** be objects with `src` and `alt` text, for example:
+
+```json
+{
+  "src": "/img/pokepse.png",
+  "alt": {
+    "en": "…",
+    "es": "…"
+  }
+}
+```
+
+English version is obligatory. If, e.g. Spanish is missing, alt text will fall back to English.
+
 Banner styles are in `src/assets/css/membership-banner.css`
 

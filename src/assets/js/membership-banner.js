@@ -86,8 +86,9 @@
     var posters = config.posters && config.posters.length
       ? config.posters
       : ["/img/ask-not-tei.svg"];
-    var posterUrl = posters[Math.floor(Math.random() * posters.length)];
-    var isRaster = /\.(png|jpe?g|gif|webp)(\?|$)/i.test(posterUrl);
+    var poster = posters[Math.floor(Math.random() * posters.length)];
+    var posterUrl = typeof poster === "string" ? poster : poster.src;
+    var isRaster = !/\.svg(\?|$)/i.test(posterUrl);
 
     var popup = document.createElement("div");
     popup.className = "tei-membership-banner__popup";
@@ -96,11 +97,14 @@
       var posterLink = document.createElement("a");
       posterLink.href = config.href;
       posterLink.className = "tei-membership-banner__poster-link";
-      posterLink.setAttribute("aria-label", localized(config.label, lang) || "Membership");
 
       var img = document.createElement("img");
       img.src = posterUrl;
-      img.alt = "";
+      var altText = typeof poster === "string" ? "" : localized(poster.alt, lang);
+      img.alt = altText;
+      if (altText) {
+        img.title = altText;
+      }
       img.className = "tei-membership-banner__poster";
       posterLink.appendChild(img);
       popup.appendChild(posterLink);
