@@ -5,8 +5,14 @@
     "es": "Hazte miembro"
   },
   "posters": [
-    "/img/guidelines-tree.png",
-    "/img/pokepse.png"
+    "/img/guidelines-tree.svg",
+    {
+      "src": "/img/pokepse.png",
+      "alt": {
+        "en": "O little town of Poughkeepsie: a carol parody marking the TEI's inception at Vassar College in 1987, with TEI lying in a manger.",
+        "es": "Oh pueblecito de Poughkeepsie: parodia de villancico que celebra el origen de la TEI en el Vassar College en 1987, con la TEI acostada en un pesebre."
+      }
+    }
   ],
   "slogans": {
     "en": [

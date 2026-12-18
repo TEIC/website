@@ -96,6 +96,14 @@
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .tei-membership-banner__popup,
+  .tei-membership-banner:hover .tei-membership-banner__popup,
+  .tei-membership-banner:focus-within .tei-membership-banner__popup {
+    display: none !important;
+  }
+}
+
 @media print {
   .tei-membership-banner {
     display: none !important;
