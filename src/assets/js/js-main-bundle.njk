@@ -4,3 +4,24 @@ permalink: /js/main.js
 {% include "../../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js" %}
 {% include "../../../node_modules/@popperjs/core/dist/umd/popper.min.js" %}
 {% include "./membership-banner.js" %}
+
+// Avoid direct teic.css request from live tei-c.org that would block
+// painting if the file is opened when tei-c.org is unreachable. This script
+// is loaded asynchronously, so the stylesheet is requested only when the site
+// can be reached. It is inserted first so guidelines.css still overrides it.
+// Other site pages already link /css/teic.css and are left unchanged.
+(function () {
+  //not a Guidelines page; do nothing
+  if (!document.querySelector('link[rel="stylesheet"][href$="guidelines.css"]')) {
+    return;
+  }
+  //already includes teic.css; do nothing
+  if (document.querySelector('link[rel="stylesheet"][href$="teic.css"]')) {
+    return;
+  }
+  var link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = "https://tei-c.org/css/teic.css";
+  var first = document.querySelector('link[rel="stylesheet"]');
+  first.parentNode.insertBefore(link, first);
+})();
