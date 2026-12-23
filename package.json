@@ -12,9 +12,9 @@
   "author": "Hugh Cayless",
   "license": "BSD-2-Clause",
   "devDependencies": {
-    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-navigation": "~1.0.2",
-    "@11ty/eleventy-plugin-rss": "^3.0.0"
+    "@11ty/eleventy-plugin-rss": "^4.0.1"
   },
   "dependencies": {
     "bootstrap": "^5.3.7",
