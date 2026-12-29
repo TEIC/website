@@ -204,7 +204,7 @@ started ~09:30
 #### Review poll responses to the P6 panel at TEI Conference
 
 ##### Poll Question 1: What frustrates you about P5?
-(EBB’s summary of poll responses):
+*EBB’s summary of poll responses*
 * Inconsistencies, for example elements that can have children that make no sense.
 * Tooling around customizations is clunky: appreciation but dislike for RomaJS and TEIGarage.
 * How to better separate tooling from interface to make more interfaces possible?
@@ -255,7 +255,7 @@ UHK: blueprints could demonstrate document structure, and TEI can serve as an in
 * JT: express blueprints as ODDs so as not to alienate users. RV: ODD is not the best way. EB: perhaps keep the abstract idea of chaining.
 
 ##### Poll Question 2: What in P5 feels like an essential feature that should not be changed?
-(EBB’s summary of poll responses):
+*EBB’s summary of poll responses*
 * Adaptability via ODDs and schematron
 * Rich attribute support
 * Retain the idea of the teiHeader but sort out the current jumble of file-level metadata, document/source metadata, and publishing metadata.
@@ -267,13 +267,13 @@ UHK: blueprints could demonstrate document structure, and TEI can serve as an in
 * Not sure what is meant by “rich attribute support”.
 
 ##### Poll Question 3: How should P6 be different from P5?
-(EBB’s summary of poll responses):
+*EBB’s summary of poll responses*
 * YES! It has to be or it’s p5 v. 5.25.0.
 * Simplify: Model classes are super hard to explain.
 * More support for describing born-digital content: file types, code, interactivity, programmatic behavior.
 
 ##### Poll Question 4: Is P6 worth the trouble?
-(EBB’s summary of poll responses):
+*EBB’s summary of poll responses*
 * Yes, but get help from the community, and don’t waste time keeping things the way they were.
 * A couple of other comments that basically say “Yes”.
 
