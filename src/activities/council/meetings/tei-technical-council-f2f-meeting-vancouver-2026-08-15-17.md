@@ -91,7 +91,7 @@ Identify resources for funding TEI and Council activity
   * **Action on EB**: Establish a Slack group and small task force group to research the opportunities available in Europe.
 * Dmitra: Begin with EU first and then research other options afterwards.
 * SB: Long-term strategy? Consider a system like ADHO: regional TEI organizations around the world.
-  * TR: ADHO’s structure is very complicated. 
+  * TR: ADHO’s structure is very complicated.
   * Dimitra: We are smaller and need to strategize something simpler. So we should plan strategic satellite organizations. Give the TEI offices that can gain access to alternative sources of funding.
 * JT: How will Board differentiate funding bids and institutional financial support?
 
@@ -452,7 +452,7 @@ Council reviewed a draft syllabus and guide well in progress thanks to EB and TO
 * MH: It would be good to consider the issue of trust when it comes to completing tickets. We can trust that if 3 or 4 of us agree on a ticket, it should be approved to go.
 * We may need a policy on deadlock: When we’re divided and there’s not a clear majority, or when we do have a clear majority with a few vocal dissenters.
 * Discussion / review of Council’s practice of discussion and voting on tickets. Bylaws do indicate we are to vote. But we don’t formally vote often. We form consensus in discussion, and then we respond to the community. Should we set some clearer principles for decision making: voting, discussion, and community input?
-* We create a `#P5-tickets` Slack channel for Council to experiment with Slack canvas and the P5 ticket table. This channel (but only this one) can be used for the Technical Contributor program as well. Also keep tables in the Council agendas to review holistically.	
+* We create a `#P5-tickets` Slack channel for Council to experiment with Slack canvas and the P5 ticket table. This channel (but only this one) can be used for the Technical Contributor program as well. Also keep tables in the Council agendas to review holistically.
  * Scheduling tickets for discussion during TEI Council meetings is generally agreed to be a good idea to try to keep us informed about which tickets are high priority. Try to keep the list down to 2 or 3 tickets to be addressed per call. Ask for people to add tickets to the Council agenda document the week before a call. Council all gets involved in helping with F2F agendas.
 
 #### What’s next for P6 development?
@@ -467,8 +467,8 @@ Council reviewed a draft syllabus and guide well in progress thanks to EB and TO
 
 Council merged PRs:
 
-* [2946](https://github.com/TEIC/TEI/pull/2946): Add \<am\> to att.transcriptional, closes [\#2752](https://github.com/TEIC/TEI/issues/2752)
+* [2946](https://github.com/TEIC/TEI/pull/2946): Add `<am\>` to att.transcriptional, closes [\#2752](https://github.com/TEIC/TEI/issues/2752)
 * [2950](https://github.com/TEIC/TEI/pull/2950): Empty element example improved, closes [\#2177](http://github.com/TEIC/TEI/issues/2177)
-* [2952](https://github.com/TEIC/TEI/pull/2952): Makes \<rs\> a member of att.datable, closes [\#2389](https://github.com/TEIC/TEI/issues/2389)
+* [2952](https://github.com/TEIC/TEI/pull/2952): Makes `<rs\>` a member of att.datable, closes [\#2389](https://github.com/TEIC/TEI/issues/2389)
 * [2954](https://github.com/TEIC/TEI/pull/2954): added att.global.editorialStatus and related guidelines language, closes [\#2013](https://github.com/TEIC/TEI/issues/2013)
 
