@@ -230,7 +230,7 @@ This discussion was lengthy, so a condensed summary follows with rough topic hea
 *Correct use of TEI*
 
 * JT: the aim is to drop the notion that people use TEI incorrectly. A discipline may find markup problematic, but not the TEI itself.
-* MH and EBB: misinterpreting an element’s semantics is still a kind of incorrect use.
+* MH and EBB: misinterpreting an element’s semantics is still incorrect use.
 
 *Interchange and interoperability*
 
