@@ -91,7 +91,7 @@ Identify resources for funding TEI and Council activity
   * **Action on EB**: Establish a Slack group and small task force group to research the opportunities available in Europe.
 * Dmitra: Begin with EU first and then research other options afterwards.
 * SB: Long-term strategy? Consider a system like ADHO: regional TEI organizations around the world.
-  * TR: ADHO’s structure is very complicated.
+  * TR: ADHO’s structure is very complicated. 
   * Dimitra: We are smaller and need to strategize something simpler. So we should plan strategic satellite organizations. Give the TEI offices that can gain access to alternative sources of funding.
 * JT: How will Board differentiate funding bids and institutional financial support?
 
@@ -202,6 +202,7 @@ Council worked together to carefully evaluate write access permissions on both G
 started ~09:30
 
 #### Review poll responses to the P6 panel at TEI Conference
+Context: Council circulated a poll among the TEI 2026 conference attendees in Vancouver to find out participants' ideas about TEI P5 and TEI P6.
 
 ##### Poll Question 1: What frustrates you about P5?
 *EBB’s summary of poll responses*
@@ -288,7 +289,7 @@ Council’s continuing discussion of the poll begins by seeking to circulate it 
 - HBS finds the four questions good, notes that free-text answers take time, and suggests re-sending it as is to TEI-L. RV suggests a Google Form.
 - JT also proposed sending it to the DHSI list to ask why people stopped using, or never used, TEI, which could help justify P6.
 - Reasons people avoid TEI:
-  - EBB: Some people have been told not to do TEI projects. It is perceived as associated with cultural appropriation, its hierarchical structure is seen as distasteful, and it is considered labour-intensive.
+  - Over the past decade, at humanities conferences EBB has spoken to scholars who have been told not to do TEI projects, or were discouraged in grad programs from starting them. It is considered too labor-intensive, but worse, the hierarchical structure of TEI in XML is considered distasteful or problematic when humanists seek to problematize authoritative structures. The TEI can address this, but we should be aware this is a problem.
   - TR: Computational literary studies prefers plain text with metadata stored elsewhere, though TEI is sometimes promoted for corpora.
   - UHK: computer scientists find it too loosely structured and poor for interoperability.
 - JT: This is exactly why a survey is needed, including why former sponsors (e.g., Manifold, HathiTrust) no longer use TEI.
@@ -452,7 +453,7 @@ Council reviewed a draft syllabus and guide well in progress thanks to EB and TO
 * MH: It would be good to consider the issue of trust when it comes to completing tickets. We can trust that if 3 or 4 of us agree on a ticket, it should be approved to go.
 * We may need a policy on deadlock: When we’re divided and there’s not a clear majority, or when we do have a clear majority with a few vocal dissenters.
 * Discussion / review of Council’s practice of discussion and voting on tickets. Bylaws do indicate we are to vote. But we don’t formally vote often. We form consensus in discussion, and then we respond to the community. Should we set some clearer principles for decision making: voting, discussion, and community input?
-* We create a `#P5-tickets` Slack channel for Council to experiment with Slack canvas and the P5 ticket table. This channel (but only this one) can be used for the Technical Contributor program as well. Also keep tables in the Council agendas to review holistically.
+* We create a `#P5-tickets` Slack channel for Council to experiment with Slack canvas and the P5 ticket table. This channel (but only this one) can be used for the Technical Contributor program as well. Also keep tables in the Council agendas to review holistically.	
  * Scheduling tickets for discussion during TEI Council meetings is generally agreed to be a good idea to try to keep us informed about which tickets are high priority. Try to keep the list down to 2 or 3 tickets to be addressed per call. Ask for people to add tickets to the Council agenda document the week before a call. Council all gets involved in helping with F2F agendas.
 
 #### What’s next for P6 development?
@@ -470,5 +471,5 @@ Council merged PRs:
 * [2946](https://github.com/TEIC/TEI/pull/2946): Add `<am\>` to att.transcriptional, closes [\#2752](https://github.com/TEIC/TEI/issues/2752)
 * [2950](https://github.com/TEIC/TEI/pull/2950): Empty element example improved, closes [\#2177](http://github.com/TEIC/TEI/issues/2177)
 * [2952](https://github.com/TEIC/TEI/pull/2952): Makes `<rs\>` a member of att.datable, closes [\#2389](https://github.com/TEIC/TEI/issues/2389)
-* [2954](https://github.com/TEIC/TEI/pull/2954): added att.global.editorialStatus and related guidelines language, closes [\#2013](https://github.com/TEIC/TEI/issues/2013)
+* [2954](https://github.com/TEIC/TEI/pull/2954): added `att.global.editorialStatus` and related guidelines language, closes [\#2013](https://github.com/TEIC/TEI/issues/2013)
 
