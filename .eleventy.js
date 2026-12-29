@@ -117,10 +117,19 @@ export default function (eleventyConfig) {
 
     compile: async function(inputContent, inputPath) {
       let parsed = path.parse(inputPath);
+      // Bootstrap 5 still uses Sass APIs that Dart Sass has deprecated;
+      // silence those until an upgrade to Bootstrap 6. See:
+      // https://getbootstrap.com/docs/5.3/getting-started/vite/
       let result = sass.compileString(inputContent, {
         loadPaths: [
           parsed.dir || ".",
           this.config.dir.includes
+        ],
+        silenceDeprecations: [
+          "import",
+          "color-functions",
+          "global-builtin",
+          "if-function"
         ]
       });
 

@@ -63,10 +63,17 @@
     filter: drop-shadow(0 14px 28px rgba(8, 36, 63, 0.35));
   }
 
-  .tei-membership-banner__popup svg {
+  .tei-membership-banner__popup svg,
+  .tei-membership-banner__popup .tei-membership-banner__poster {
     display: block;
     width: 100%;
     height: auto;
+  }
+
+  .tei-membership-banner__poster-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
   }
 
   .tei-membership-banner__popup .join,
@@ -86,6 +93,14 @@
     visibility: visible;
     pointer-events: auto;
     transform: translateX(-50%) translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tei-membership-banner__popup,
+  .tei-membership-banner:hover .tei-membership-banner__popup,
+  .tei-membership-banner:focus-within .tei-membership-banner__popup {
+    display: none !important;
   }
 }
 
