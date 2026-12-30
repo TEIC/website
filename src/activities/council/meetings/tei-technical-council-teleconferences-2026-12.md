@@ -190,7 +190,7 @@ Set plans in new year / implement after the next release.
       * JT: If we frame this as aligning to the Styleguide, to align the AI content with the aesthetic of the TEI Guidelines and TCW.
 
     * **Reminder: Action** on **subgroup** (RV, JT, MH, EBB, TR) by **2027-01-04**: Update document, making it into a draft TCW34, based on this conversation today.  
-      * RV: TCWs don’t have explicit versioning besides revisionDesc. Can we have it for TCW34 (Internal AI Policy)?
+      * RV: TCWs don’t have explicit versioning besides `revisionDesc`. Can we have it for TCW34 (Internal AI Policy)?
 
     * Test [PR \#2998](https://github.com/TEIC/TEI/pull/2998) with AI disclosure.  
     * Consider: Should our next release be marked as the last one without an AI policy or potentially without a significant contribution from AI?
