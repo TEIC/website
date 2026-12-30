@@ -174,7 +174,6 @@ Started @ 15:34Z
 * Martina Scholger (MS)
 
 
-
 ### Grants to discuss with Board?  
 
   * EBB attended info session for [Humanity in AI Grant](https://humanityai.ai/open-call/):   
