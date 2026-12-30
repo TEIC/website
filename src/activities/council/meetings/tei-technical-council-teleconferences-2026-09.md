@@ -237,7 +237,7 @@ Started @ 15:34Z
   	* See [RV comment](https://github.com/TEIC/TEI/issues/2282#issuecomment-3292757277) with which MH & SB, and Council concur. 
   * Note that this is NOT for PureODD. Steps required would be:  
   		* Extend deprecation of attRef/@name (currently set to 7½ weeks from now)  
-  		* Allow \<rng:ref\> as a child of \<attList\>  
+  		* Allow `<rng:ref>` as a child of `<attList>`  
   		* Change Stylesheets so it is handled properly  
   		* Maybe add an example (in 23.8.2?)  
   		* Change any occurrences in P5 (there is one in Exemplars/tei\_its.odd)  
@@ -249,7 +249,7 @@ Started @ 15:34Z
 	* See [final comment](https://github.com/TEIC/TEI/issues/2826#issuecomment-5298964557)) 
   	* Discussion over whether this should be generally applicable or just for P5 ODDs. Possible for project customizers to want to add additional remarks in a language? But arguably they can/should condense them?  
   	* Consensus that we should just do this for P5 ODDs so we won’t need a deprecation period…  
-  	* Shouldn’t your own remark have its own `@ident`? Ident is optional on `\<remarks>` but we will require it after the deprecation period (middle of 2027). Council agreed and noted on ticket. 
+  	* Shouldn’t your own remark have its own `@ident`? Ident is optional on `<remarks>` but we will require it after the deprecation period (middle of 2027). Council agreed and noted on ticket. 
   	 
 * [\#2877](https://github.com/TEIC/TEI/issues/2877) “one and only one `<schemaSpec>` per customization ODD”  
   This requires discussion (and work if we want to do it; and would need deprecation).  
