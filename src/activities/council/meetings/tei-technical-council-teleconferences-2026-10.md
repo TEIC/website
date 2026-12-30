@@ -47,7 +47,7 @@ Started @ \~16:39Z, ended @ \~18:10Z
     * Should Council continue to better specify the TEI PM and take this on?  
     * JT: Determining whether the processing model is a core part of the TEI infrastructure  (and learning from, adapting recommendations from those who have already implemented it) or whether we consider implementation of the Processing Model as *extending* the TEI’s Stylesheets etc
 
-### [Humanity AI grant](https://docs.google.com/document/d/1wJ9e_5DSnJcGKuDxOftZ-TJug1QJwsGkI_I8NVsFC_4/edit?tab=t.0) update  
+### Humanity AI grant update  
   * First round is due Wed. 10/21  
   * [2026-HumanityAI-ProposalDraft](https://docs.google.com/document/d/1wJ9e_5DSnJcGKuDxOftZ-TJug1QJwsGkI_I8NVsFC_4/edit?tab=t.0)  
   * EBB is seeking approval from Board.
