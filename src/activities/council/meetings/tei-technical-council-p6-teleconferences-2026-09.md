@@ -188,8 +188,7 @@ Started @ 15:34Z
     * Write/Draft proposal info here. Board would be submitting this so we need to work with them / get their approval:   
       [2026-HumanityAI-ProposalDraft](https://docs.google.com/document/d/1wJ9e_5DSnJcGKuDxOftZ-TJug1QJwsGkI_I8NVsFC_4/edit?tab=t.0)
 
-### AI use/research \+ disclosure in Council work (Topic raised but not discussed at Vancouver F2F)  
-    
+### AI use/research \+ disclosure in Council work 
     
  * Contribution policies to consider:
   	* Codeberg: [https\://codeberg.org/](https://codeberg.org/)   
@@ -199,12 +198,12 @@ Started @ 15:34Z
 * Should we make a policy about community commits to the TEI repositories?  
 * But also, how do we want to do work within Council?   
 * TR: Editopia conference discussed AI a lot in relation to digital editions. We do need to include / allow it in some way, but set some guidelines for ourselves.   
-* AI attribution as co-author of certain materials? If involved in commits.  
+	* AI attribution as co-author of certain materials? If involved in commits.  
     * HBS: Do we limit ourselves to open-source models? Or limit ourselves to specific models that we approve of, that work fairly with attribution of source materials?   
     * TR: AI needs to be included in grant applications in long-term projects: how used / say for translations in digital edition. In his grants: evaluating models: which are non-commercial, more open, better for the community? Self-hosting models for the TEI.  
     * JT: Maybe developing TEI’s policy and resources on AI use are part of the HumanityAI grant application. But also maybe we can create something now so as not to avoid the issue.  
     * MH: We should avoid incurring expensive dependencies. But AI can and does make helpful contributions with well-documented code and tests, if directed appropriately. When we review a PR, we do need to understand and be able to maintain what’s included in it.   
-    * Magdalena: Community contributions should be reviewed as a priority, and perhaps this policy should exclude bots, and reserve the right to deprioritize contributions where a human is apparently not taking responsibility. A human should be making each PR and be able to explain it to us (we shouldn’t have to review things we don’t understand.)  
+    * MT: Community contributions should be reviewed as a priority, and perhaps this policy should exclude bots, and reserve the right to deprioritize contributions where a human is apparently not taking responsibility. A human should be making each PR and be able to explain it to us (we shouldn’t have to review things we don’t understand.)  
     * MH: Likes PKP’s rule on this: “Do not submit code, comments, or any other contribution using an unmonitored AI agent.”, but would tighten it up by removing “unmonitored”. All commits, PRs, etc. should be made by a human.  
     * **Action on subgroup (RV, JT, MH, EBB, TR)**: begin draft of an AI policy by 2026-10-07 meeting
 
@@ -260,7 +259,7 @@ Started @ 15:34Z
  	* But we recommend doing this kind of thing with ODD chaining now.  
   	* Is it a problem worth fixing?   
   	* JT: Looking ahead to P6, ATOP might want to be defensive of having too many options to process. We should continue to handle this parameter to specify a schemaSpec, because we already handle multiple `<TEI\>`s in a `<teiCorpus\>`.   
-  * Unresolved: To be discussed in a future meeting.
+  	* Unresolved: Discussion to be continued in a future meeting.
 
 
 
