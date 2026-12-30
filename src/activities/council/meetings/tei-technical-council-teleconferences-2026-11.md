@@ -4,6 +4,8 @@ date: 2026-11
 ---
 # TEI Technical Council Teleconferences, 2026-11
 
+##  2026-11-04 Teleconference
+
 09:30 – 11:00 PCT  \|   11:30 – 13:00 ET  \|  16:30 – 18:00 GMT  \| 17:30 – 19:00 CET
 
 ### Present:
