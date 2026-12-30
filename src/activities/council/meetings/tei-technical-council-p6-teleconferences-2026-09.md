@@ -34,13 +34,14 @@ Started @ \~15:35Z
 ### Topic of the next September meeting: Stylesheets or P6?  
   * Discussion: If we work on ATOP tickets, we'll make it easier to maintain P5 while working on P6.  
   * What's going to be the equivalent of tagdocs / tagdocs processing for P6?  
-  * SB and MH: Clearly specifying ODD for P5 will give us a better starting point for P6.  
-  * See TCW 33 (which does not have any content, yet)  
+  * SB and MH: Clearly specifying ODD for P5 will give us a better starting point for P6. 
+  * See [TCW 33: Formal Specification for ODD and ODD Processing
+](https://tei-c.org/documentation/tcw33/)  which needs to be developed.
   * RV: can we split next meeting to ATOP/Stylesheets and P6?  
   * SB: Clarification: they're not the same thing: Stylesheets is about processing GL.  
-  * **Action on SB, HBS, MH:** To triage Stylesheets issues ahead of next (P5) Council meeting  
-  * Plan: next mtg will be split ATOP & P6; meeting after that (P5) split GLs & Stylesheets  
-  * RV: ATOP work may be orthogonal to P6: work that we can solve on Stylesheets that we can complete will help us save time to work on P6.  
+  * Plan: Council's next meeting will be split ATOP & P6; meeting after that (P5) split GLs & Stylesheets  
+  	* **Action on SB, HBS, MH:** To triage Stylesheets issues ahead of next (P5) Council meeting  
+  	* RV: ATOP work may be orthogonal to P6: work that we can solve on Stylesheets that we can complete will help us save time to work on P6.  
   * **Decision**: The next P6 meeting can start with ATOP and then we move on to P6 discussion, with a focus on what will replace ODD.**
 
 ### Assign new Guidelines / Stylesheets issues   
