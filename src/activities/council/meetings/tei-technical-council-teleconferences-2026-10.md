@@ -65,7 +65,7 @@ Started @ \~16:39Z, ended @ \~18:10Z
   * Repo: [https\://github.com/TEIC/Technical-Contributors](https://github.com/TEIC/Technical-Contributors)   
   * Website: [https\://teic.github.io/Technical-Contributors/](https://teic.github.io/Technical-Contributors/)  
   * Syllabus: [Technical Contributor Program Syllabus DRAFT \- Google Docs](https://docs.google.com/document/d/1PlzKfTj7vvfSX1DNRoMxRUUjZKNcWvA86EpwMsFnR4k/edit?tab=t.0#heading=h.g4l0rpy0h6fv)   
-  * \[Reminders of materials needed / tasks to do\]  
+  * Reminders of materials needed / tasks to do  
   * TOC: Website is updated with lesson descriptions  
   * How shall Council members contribute?   
     * Provide links on the GitHub repo rather than Slack.   
@@ -92,7 +92,7 @@ Started @ \~16:39Z, ended @ \~18:10Z
     
 ### Deprecation issues
   
-* Dealing with `<valList\>` outside of `<content\>` MS & EB have already gone ahead and implemented the deprecation of `macroSpec/valList` and `dataSpec/valList`.  
+* Dealing with `<valList>` outside of `<content>` MS & EB have already gone ahead and implemented the deprecation of `macroSpec/valList` and `dataSpec/valList`.  
       * They copied the steps taken to deprecate `vallist` from `elementSpec`  
       * The next step seems reasonable since we’d deprecated it on `elementSpec`   
       * However, Council had made this decision not to deprecate but just remove it b/c we didn’t think anyone used it in real life.   

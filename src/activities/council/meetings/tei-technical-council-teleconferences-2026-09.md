@@ -138,15 +138,15 @@ Started @ \~15:35Z
     * MH writing comment to ask James to provide an example, etc.  
     * Removed Draft label.  
 
-* [TEI Issue \#2938](https://github.com/TEIC/TEI/issues/2938): This just needs a decision from Council: should we continue to avoid using `<valDesc\>` in P5 (and therefore remove the only three instances of it), or is there no reason for the injunction to avoid it (in which case we need to figure out when to use \<remarks\> and when to use \<valDesc\>).  
-    * JT: We could get rid of `<valDesc/>`  
+* [TEI Issue \#2938](https://github.com/TEIC/TEI/issues/2938): This just needs a decision from Council: should we continue to avoid using `<valDesc>` in P5 (and therefore remove the only three instances of it), or is there no reason for the injunction to avoid it (in which case we need to figure out when to use \<remarks\> and when to use \<valDesc\>).  
+    * JT: We could get rid of `<valDesc>`  
     * SB: maybe just remove it from p5ODDs so it's not in the GL processing.  
     * MH: writing on ticket to replace the isolated instances of it in the GL and then remove it from P5Odds.  
-    * JT: The only place we use valDesc is on attDef, so we should add a `<remarks\>` about that to help clarify for people.  
+    * JT: The only place we use valDesc is on attDef, so we should add a `<remarks>` about that to help clarify for people.  
     * MH: Ask the TEI Community if anyone is using valDesc  
     * SB: Review the ODDs in the ATOP repo to see if it's in use there and decide.  
     * **Action on Council by next Council meeting:** Determine whether `<valDesc>` is in use and decide on whether to deprecate it or not.  
-    * JT: Recommend the use of constraintSpec instead of `<valDesc/>`: [https\://github.com/TEIC/TEI/issues/2875](https://github.com/TEIC/TEI/issues/2875) 
+    * JT: Recommend the use of constraintSpec instead of `<valDesc>`: [https\://github.com/TEIC/TEI/issues/2875](https://github.com/TEIC/TEI/issues/2875) 
 
 
 # 2026-09-23 Teleconference
@@ -230,7 +230,7 @@ Started @ 15:34Z
   We think this is uncontroversial, but should get Council approval, and would be better to do this very soon (to match [\#2886](https://github.com/TEIC/TEI/pull/2886)).  
   * Decision (posted on ticket): Council approves this plan, and treating it as a corrigible error without need for deprecation.
 
-* [\#2282](https://github.com/TEIC/TEI/issues/2282) “attributes of \<attRef\>”  
+* [\#2282](https://github.com/TEIC/TEI/issues/2282) attributes of `<attRef>`  
   
   * Most of this is already set: we have already changed `@name` to `@key`, and we approved requiring `@key` and `@class`. 
   * Remaining work: Come up with a mechanism for referring to an attribute defined in a RELAX NG grammar, not using TEI ODD; 
@@ -242,23 +242,23 @@ Started @ 15:34Z
   		* Maybe add an example (in 23.8.2?)  
   		* Change any occurrences in P5 (there is one in Exemplars/tei\_its.odd)  
   		
-* [PR \#2960](https://github.com/TEIC/TEI/pull/2960) “allow only one child `<desc\>`, `<gloss\>`, or `<remarks\>` of a given language”  
+* [PR \#2960](https://github.com/TEIC/TEI/pull/2960) “allow only one child `<desc>`, `<gloss>`, or `<remarks>` of a given language”  
 	*  Reviewed by MH and RV. Merged by HBS during meeting. This closes [\#2729](https://github.com/TEIC/TEI/issues/2729))
 
 * [\#2826](https://github.com/TEIC/TEI/issues/2826)  
 	* See [final comment](https://github.com/TEIC/TEI/issues/2826#issuecomment-5298964557)) 
   	* Discussion over whether this should be generally applicable or just for P5 ODDs. Possible for project customizers to want to add additional remarks in a language? But arguably they can/should condense them?  
   	* Consensus that we should just do this for P5 ODDs so we won’t need a deprecation period…  
-  	* Shouldn’t your own remark have its own `@ident`? Ident is optional on `\<remarks\>` but we will require it after the deprecation period (middle of 2027). Council agreed and noted on ticket. 
+  	* Shouldn’t your own remark have its own `@ident`? Ident is optional on `\<remarks>` but we will require it after the deprecation period (middle of 2027). Council agreed and noted on ticket. 
   	 
-* [\#2877](https://github.com/TEIC/TEI/issues/2877) “one and only one `<schemaSpec\>` per customization ODD”  
+* [\#2877](https://github.com/TEIC/TEI/issues/2877) “one and only one `<schemaSpec>` per customization ODD”  
   This requires discussion (and work if we want to do it; and would need deprecation).  
-  	* SB: Only the first `<schemaSpec\>` (in document order) is processed unless the user specifies a different one via its `@ident`.  
+  	* SB: Only the first `<schemaSpec>` (in document order) is processed unless the user specifies a different one via its `@ident`.  
   	* Purposely having multiple \<schemaSpec\>s in a single ODD document is very rare, but does happen.  
- 	* Might be done to generate multiple similar schemas, potentially using a lot of `<specGrp\>`s (and `<specGrpRef\>`s) for the parts that are the same.  
+ 	* Might be done to generate multiple similar schemas, potentially using a lot of `<specGrp>`s (and `<specGrpRef>`s) for the parts that are the same.  
  	* But we recommend doing this kind of thing with ODD chaining now.  
   	* Is it a problem worth fixing?   
-  	* JT: Looking ahead to P6, ATOP might want to be defensive of having too many options to process. We should continue to handle this parameter to specify a schemaSpec, because we already handle multiple `<TEI\>`s in a `<teiCorpus\>`.   
+  	* JT: Looking ahead to P6, ATOP might want to be defensive of having too many options to process. We should continue to handle this parameter to specify a schemaSpec, because we already handle multiple `<TEI>`s in a `<teiCorpus>`.   
   	* Unresolved: Discussion to be continued in a future meeting.
 
 

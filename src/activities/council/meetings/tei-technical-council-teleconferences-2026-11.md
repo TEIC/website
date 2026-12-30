@@ -76,17 +76,17 @@ In December, revisit meeting dates / times for Council calls for the new year.
     * JT: We need better clarification about what is deprecatable and what is a corrigible error, as the current specification and definition is too loosely defined to be useful.  
     * **Action on JT by 2026-11-05:** Edit existing ticket in the Documentation repo [\#30](https://github.com/TEIC/Documentation/issues/30) to update the deprecation procedure to improve the definition of a corrigible error and clarify the specifications for the deprecation process.   
         
-* [TEI issue \#2929](https://github.com/TEIC/TEI/issues/2929) \- Customization issue with @mode and \<valList\> inside \<content\>:  
-    * We think the intention and expectation is that when valList is in content applied as a customization, the behavior will be that the entirety of the content is replaced by the new valList. (That is usually the default behavior elsewhere in our processing.)  \[Add to ticket\]  
+* [TEI issue \#2929](https://github.com/TEIC/TEI/issues/2929) \- Customization issue with `@mode` and `<valList>` inside `<content>`:  
+    * We think the intention and expectation is that when `valList` is in content applied as a customization, the behavior will be that the entirety of the content is replaced by the new `valList`. (That is usually the default behavior elsewhere in our processing.)  [2026-11-04: MH added this to the ticket.]  
     * Need to add documentation in the Guidelines.   
     * Status Go to test to be sure it works as expected. If it does not work as expected, open a Stylesheets ticket to resolve the issue.  
         
-* TEI issue [\#2877](https://github.com/TEIC/TEI/issues/2877) \- one and only one `<schemaSpec\>` per customization ODD:  
+* TEI issue [\#2877](https://github.com/TEIC/TEI/issues/2877) \- one and only one `<schemaSpec>` per customization ODD:  
     * SB: recommends removing the magic processing of just the first schemaSpec, and requiring that the customizer specify in a parameter which one is to be processed, otherwise an error is issued.   
       * RV: Roma will by default pick the first or follow the Stylesheets default processing. Roma probably cannot surface the exact error message coming from Garage/Stylesheets, so it should probably indicate that it’s only processing one schemaSpec (the tool should only support a single schemaSpec). (Perhaps add documentation to that effect.)  
     * May need to open a Stylesheets ticket for processing: just to see where it’s processed and requires adjustment.   
 
-* [TEI PR \#2968](https://github.com/TEIC/TEI/pull/2968): (completed): make `<front\>` and `<back\>` content models identical (merged by North American subgroup on 2026-10-14).  
+* [TEI PR \#2968](https://github.com/TEIC/TEI/pull/2968): (completed): make `<front>` and `<back>` content models identical (merged by North American subgroup on 2026-10-14).  
 
 * [TEI issue \#2709](https://github.com/TEIC/TEI/issues/2709) : Better define `@rotate` with respect to nested zones and multiple surfaces  
     * See ticket for NA ticket subgroup recommendations for revisions.  
@@ -141,7 +141,7 @@ Please fill out calendar poll in Slack.
     * DHd will take place in Marburg (close to Frankfurt), Feb 1–5  
     * [https\://dhd2027.digitalhumanities.de/](https://dhd2027.digitalhumanities.de/)  
     * Feb 1 & 2 are workshop days  
-    * council does not need to meet in the same place \- TR is happy to offer Würzburg again (not far away from Marburg) or arrange something elsewhere in the region
+    * TR is happy to host Council in Würzburg again (not far away from Marburg) or arrange something elsewhere in the region.
 
 ### OPM Meeting? 
   * Not scheduled  
